@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel dan Formulir</title>
+</head>
+<body>
+    <h1>Biodata Saya</h1>
+    <table border="1"> <thead> 
+            <tr> 
+                <th>No.</th> 
+                <th>Nama</th> 
+                <th>Tempat/Tanggal Lahir</th>
+                <th>Alamat</th>
+                <th>No. Telepon</th> 
+            </tr> 
+        </thead> 
+        <tbody> 
+            <tr> 
+                <td>1.</td> 
+                <td>Ghoniyul Bayani Ulil Azizah</td> 
+                <td>Nganjuk, 07 Agustus 2008</td> 
+                <td>Ds. Pacekulon, Kec. Pace, Kab. Nganjuk</td>
+                <td>085731798324</td>
+            </tr> 
+        </tbody> 
+    </table> 
+ 
+    <h1>Formulir Feedback</h1> 
+    <form action="/submit-form" method="post"> 
+        <label for="nama">Nama Lengkap:</label><br> 
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama 
+Anda"><br><br> 
+ 
+        <label for="email">Alamat Email:</label><br>  
+ 
+        <input type="email" id="email" name="email" 
+placeholder="contoh@domain.com"><br><br> 
+ 
+        <label for="pesan">Komentar/Saran Anda:</label><br> 
+        <textarea id="pesan" name="pesan" rows="4" cols="50" placeholder="Tulis pesan 
+Anda di sini"></textarea><br><br> 
+ 
+        <label for="pilihan">Apakah Anda puas dengan materi ini?:</label><br> 
+        <input type="radio" id="Ya" name="pilihan" value="Ya"> 
+        <label for="pilihan">Ya</label><br> 
+        <input type="radio" id="Tidak" name="pilihan" value="Tidak"> 
+        <label for="pilihan">Tidak</label><br><br> 
+ 
+        <label for="topik">Topik yang ingin dipelajari selanjutnya:</label><br> 
+        <input type="checkbox" id="coding" name="topik[]" value="coding"> 
+        <label for="coding">Coding</label><br> 
+        <input type="checkbox" id="desain" name="topik[]" value="desain"> 
+        <label for="desain">Desain</label><br> 
+        <input type="checkbox" id="modeling 3D" name="topik[]" value="modeling 3D"> 
+        <label for="modeling 3D">Modeling 3D</label><br><br> 
+        <input type="submit" value="Kirim Feedback">
+     </form> 
+</body>
+</html>
